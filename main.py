@@ -45,3 +45,6 @@ v1.employe = e1
 
 e2.voiture = v2
 v2.employe = e2
+
+e1.voiture = None
+v1.employe = None
