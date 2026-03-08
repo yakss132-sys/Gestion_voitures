@@ -12,3 +12,11 @@ class Employe:
                 print("Voiture:", self.voiture.modele)
             else:
                 print("Aucune voiture")
+
+
+class Voiture:
+
+    def __init__(self, modele, immatriculation):
+        self.modele = modele
+        self.immatriculation = immatriculation
+        self.employe = None
