@@ -39,3 +39,9 @@ e2.afficher_info()
 
 v1.afficher_info()
 v2.afficher_info()
+
+e1.voiture = v1
+v1.employe = e1
+
+e2.voiture = v2
+v2.employe = e2
