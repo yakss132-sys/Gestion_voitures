@@ -33,3 +33,9 @@ e2 = Employe("Sara", "E02")
 
 v1 = Voiture("Toyota", "123ABC")
 v2 = Voiture("Honda", "456XYZ")
+
+e1.afficher_info()
+e2.afficher_info()
+
+v1.afficher_info()
+v2.afficher_info()
