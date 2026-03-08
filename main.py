@@ -16,14 +16,20 @@ class Employe:
 
 class Voiture:
 
-    def __init__(self, modele, immatriculation):
+    def __init__(self, modele, mmatriculation):
         self.modele = modele
-        self.immatriculation = immatriculation
+        self.mmatriculation = mmatriculation
         self.employe = None
     def afficher_info(self):
         print("Modele:", self.modele)
-        print("Immatriculation:", self.immatriculation)
+        print("mmatriculation:", self.mmatriculation)
         if self.employe:
             print("Employe:", self.employe.nom)
         else:
             print("Aucun employe")
+
+e1 = Employe("Ali", "E01")
+e2 = Employe("Sara", "E02")
+
+v1 = Voiture("Toyota", "123ABC")
+v2 = Voiture("Honda", "456XYZ")
